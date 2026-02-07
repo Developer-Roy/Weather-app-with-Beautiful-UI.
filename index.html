@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather-App</title>
+    <!-- style css  -->
+    <link rel="stylesheet" href="./style.css" />
+
+    <!-- boxicons for icons  -->
+    <link
+      href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css"
+      rel="stylesheet"
+    />
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.hugeicons.com/font/hgi-stroke-rounded.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="location-date">
+        <div class="location" id="Location"></div>
+        <div class="day-time" id="greeting">Good Morning</div>
+        <div class="date" id="date"></div>
+      </div>
+
+      <div class="error-message"></div>
+
+      <div class="searchbar">
+        <div class="search-wrapper">
+          <input
+            id="locationInput"
+            type="text"
+            placeholder="search your weather..."
+            id="input"
+            class="seach-input"
+          />
+          <button id="inputBtn">
+            <i class="bx bx-right-arrow-alt"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="weather-info">
+        <div class="main-info">
+          <div class="temp-heading">
+            <h1 id="main-temp" class="temp">0°c</h1>
+          </div>
+
+          <div class="curr-location" ></div>
+
+          <div class="mobile-view">
+          <div class="colu-1">
+            <div class="box box1">
+              <p><i class="bx bxs-thermometer"></i> temprature</p>
+              <h1 class="temp">0°c</h1>
+              <p class="box-para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              </p>
+            </div>
+            <div class="box box2">
+              <p>
+                <img src="./assets/icons8-humidity-16.png" alt="" /> Humidity
+              </p>
+              <h1 class="humidity">0%</h1>
+              <p class="box-para">
+                Lorem ipsum dolor, sit amet consectetur adipisicing elit.
+              </p>
+            </div>
+          </div>
+          <div class="colu-2">
+            <div class="box box3">
+              <p><i class="bx bx-wind"></i> Wind speed</p>
+              <h1 class="wind">0 km/h</h1>
+              <p class="box-para">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+              </p>
+            </div>
+            <div class="box box4">
+              <p>
+                <img src="./assets/icons8-visibility-16.png " alt="" />
+                visibility
+              </p>
+              <h1 class="visibility">0 mi</h1>
+              <p class="box-para">
+                Lorem ipsum dolor sit amet consectetur adipisicing elit.
+              </p>
+            </div>
+          </div>
+          </div>
+        </div>
+
+        <div class="second-main">
+          <div class="forecast hourly-forecast">
+            <div>
+              <span> <i class="bx bx-time-five"></i> Hourly Forecast</span>
+            </div>
+            <div class="Hboxs">
+              <div class="h-box">
+                <span>Now</span>
+                <h1 class="temp">26°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-glyphs/30/cloud.png"
+                  alt="cloud"
+                />
+              </div>
+              <div class="h-box">
+                <span>15:00</span>
+                <h1 class="temp">24°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/ios-glyphs/30/rain--v1.png"
+                  alt="rain--v1"
+                />
+              </div>
+              <div class="h-box">
+                <span>16:00</span>
+                <h1 class="temp">25°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-filled/50/partly-cloudy-rain--v1.png"
+                  alt="partly-cloudy-rain--v1"
+                />
+              </div>
+              <div class="h-box">
+                <span>17:00</span>
+                <h1 class="temp">27°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-glyphs/30/cloud.png"
+                  alt="cloud"
+                />
+              </div>
+              <div class="h-box">
+                <span>18:00</span>
+                <h1 class="temp">23°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/material-sharp/24/cloud-lighting--v1.png"
+                  alt="cloud-lighting--v1"
+                />
+              </div>
+              <div class="h-box">
+                <span>19:00</span>
+                <h1 class="temp">26°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/ios-glyphs/30/rain--v1.png"
+                  alt="rain--v1"
+                />
+              </div>
+            </div>
+          </div>
+          <div class="forecast ten-days-forecast">
+            <div>
+              <span> <i class="bx bxs-calendar"></i> 06-days forecast</span>
+            </div>
+            <div class="Dboxs">
+              <div class="d-box"><span>Today</span>
+                <h1 class="temp">26°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-glyphs/30/cloud.png"
+                  alt="cloud"
+                /></div>
+              <div class="d-box"><span>Thursday</span>
+                <h1 class="temp">24°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/ios-glyphs/30/rain--v1.png"
+                  alt="rain--v1"
+                /></div>
+              <div class="d-box"><span>Friday</span>
+                <h1 class="temp">25°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-filled/50/partly-cloudy-rain--v1.png"
+                  alt="partly-cloudy-rain--v1"
+                /></div>
+              <div class="d-box"><span>Saturday</span>
+                <h1 class="temp">27°c</h1>
+                <img
+                  width="22"
+                  height="22"
+                  src="https://img.icons8.com/ios-glyphs/30/cloud.png"
+                  alt="cloud"
+                /></div>
+              <div class="d-box"><span>Sunday</span>
+                <h1 class="temp">23°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/material-sharp/24/cloud-lighting--v1.png"
+                  alt="cloud-lighting--v1"
+                /></div>
+              <div class="d-box"><span>Monday</span>
+                <h1 class="temp">26°c</h1>
+                <img
+                  width="24"
+                  height="24"
+                  src="https://img.icons8.com/ios-glyphs/30/rain--v1.png"
+                  alt="rain--v1"
+                /></div>
+            </div>
+          </div>
+          <div class="forecast video-or-picture">
+            <video id="myVideo" autoplay muted></video>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./index.js"></script>
+</html>
